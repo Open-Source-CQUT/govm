@@ -1,6 +1,6 @@
 module github.com/Open-Source-CQUT/govm
 
-go 1.22.5
+go 1.25.0
 
 require (
 	github.com/Open-Source-CQUT/gover v1.0.0
@@ -38,6 +38,6 @@ require (
 	go4.org v0.0.0-20200411211856-f5505b9728dd // indirect
 	golang.org/x/sys v0.22.0 // indirect
 	golang.org/x/term v0.22.0 // indirect
-	golang.org/x/text v0.3.8 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
